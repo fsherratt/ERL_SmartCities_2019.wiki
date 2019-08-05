@@ -19,10 +19,12 @@ Disabled
 ## 4. Environment Mapper
 Generated Map
 
-Static pre-made map (location of map)
+Static pre-made map (location of the map)
 
 ## 5. Navigator
 Enabled
+
+Disabled
 
 ## 6. POI
 Enabled
