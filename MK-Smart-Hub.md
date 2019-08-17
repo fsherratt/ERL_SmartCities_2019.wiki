@@ -1,3 +1,9 @@
+## DataHub Documentation
+https://docs.google.com/document/d/1JZiO76uum4PD-ZSnvFgsyPBroWn036L5v-G-_o4XG-0/edit
+
+Access key: d22ec71d-af83-4cd6-847c-ea5031870d9b
+Team id: bathdrones
+
 ## SciRoc DataHub Interaction
 Dear teams,
 with this email I am giving you access to the web API you will use for the interaction between the robot and the DataHub. One for each episode.
